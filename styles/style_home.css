@@ -462,6 +462,103 @@ label {
     gap: 36px;
 }
 
+
+.section-contact-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.agree-privacy{
+    display: flex;
+    margin-top: 16px;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+}
+
+ .privacy-wrapper{
+    display: flex;
+    text-align: center;
+    gap: 8px;
+} 
+
+.agree-privacy input{
+    margin: auto;
+    height: 24px;
+    width: 24px;
+    /* appearance: none; */
+    border: 3px solid rgba(84, 55, 13, 1);
+    border-radius: 3px;
+    list-style-type: none;
+    accent-color: rgba(78, 164, 135, 1);
+}
+
+input[type=checkbox] {
+  accent-color: rgba(78, 164, 135, 1);
+}
+
+input[type=checkbox]:hover {
+  background-color: rgba(241, 201, 83, 1);
+}
+
+.agree-privacy:hover input{
+    background-color: rgba(241, 201, 83, 1);
+}
+
+.agree-privacy:checked input{
+    accent-color: rgba(78, 164, 135, 1);
+}
+
+.privacy-wrapper a {
+    font-family: 'Palanquin';
+    color: rgba(78, 164, 135, 1);
+    text-decoration: none;
+}
+
+button {
+    background-color: rgb(255, 255, 255);
+    padding: 8px;
+    border-radius: 40px;
+    width: 160px;
+    border: 1px solid;
+
+
+}
+
+.btn{
+    display: flex;
+    align-items: flex-end;
+    gap: 40px;
+}
+
+
+.btn img{
+     transform: rotate(-10deg);
+}
+
+.share-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 40px;
+}
+
+.share-btn p {
+    color: rgba(115, 115, 115, 1);
+    font-family: 'Arima';
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.privacy-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
 @keyframes circle-text-rotation {
     0% {
         transform: rotate(0deg);

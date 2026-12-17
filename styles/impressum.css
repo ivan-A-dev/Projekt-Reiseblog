@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+.main-impressum {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+      margin-top: 80px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    color: white;
+}
+
+.impressum-style {
+    max-width: 800px;
+    border-radius: 30px;
+    padding: 32px;
+    background-color: var(--background-color-header)
+}

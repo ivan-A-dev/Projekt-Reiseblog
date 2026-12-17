@@ -38,10 +38,38 @@ main {
     font-weight: 700;
 }
 
+.header-content > a img {
+    height: 100%;
+    width: auto;
+    display: block;
+}
 
 .header-nav {
     padding-left: 102px;
     display: flex;
     gap: 72px;
     align-items: center;
+}
+
+.header-nav a:active{
+    color: rgba(241, 201, 83, 1);
+}
+
+.nav-highlights:hover{
+    background-image: url(../assets/img/highlight_underline.png);
+    background-size: contain;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+}
+.nav-faq:hover{
+    background-image: url(../assets/img/faq_underline.png);
+    background-size: contain;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+}
+.nav-contact:hover{
+    background-image: url(../assets/img/contact_underline.png);
+    background-size: contain;
+    background-position: center bottom;
+    background-repeat: no-repeat;
 }

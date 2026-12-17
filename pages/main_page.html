@@ -11,17 +11,20 @@
     <link rel="stylesheet" href="../styles/style_home.css">
     <link rel="stylesheet" href="../styles/footer.css">
     <link rel="stylesheet" href="../styles/header.css">
+
 </head>
 
 <body>
 
     <header class="header">
         <div class="header-content">
-            <img src="../assets/img/logo.png" alt="Logo">
+            <a href="../pages/main_page.html">
+                <img src="../assets/img/logo.png" alt="Logo">
+            </a>
             <div class="header-nav">
-                <a href="#Highlights">Highlights</a>
-                <a href="#FAQ">FAQ</a>
-                <a href="#Contact">Contact</a>
+                <a href="#Highlights" class="nav-highlights">Highlights</a>
+                <a href="#FAQ" class="nav-faq">FAQ</a>
+                <a href="#Contact" class="nav-contact">Contact</a>
             </div>
         </div>
     </header>
@@ -48,7 +51,7 @@
                 </div>
             </div>
         </section>
-        <section id=" Highlights" class="section-highlights">
+        <section class="section-highlights">
             <div class="header-highlights">
                 <img src="../assets/icons/rocket_launch.png" alt="Rakete">
                 <h3>Highlights</h3>
@@ -60,7 +63,7 @@
                 <input type="radio" name="slider" value="two">
                 <input type="radio" name="slider" value="three">
                 <input type="radio" name="slider" value="four">
-                <div class="slider-a-wrapper">
+                <div id="Highlights" class="slider-a-wrapper">
                     <div class="slider-a-element element-one">
                         <a class="pages-slide " href="../pages/article01.html"></a>
                         <div class="slider-element-text">
@@ -70,7 +73,7 @@
                         </div>
                     </div>
                     <div class="slider-a-element element-two">
-                         <a class="pages-slide " href="../pages/article02.html"></a>
+                        <a class="pages-slide " href="../pages/article02.html"></a>
                         <div class="slider-element-text">
                             <h3>Copenhagen in 3 Days: Big Experiences, Smart Spending</h3>
                             <p>Discover Copenhagen, where historic charm meets modern design, vibrant cycling culture
@@ -78,7 +81,7 @@
                         </div>
                     </div>
                     <div class="slider-a-element element-three">
-                         <a class="pages-slide " href="../pages/article03.html"></a>
+                        <a class="pages-slide " href="../pages/article03.html"></a>
                         <div class="slider-element-text">
                             <h3>Pattaya Pulse:
                                 Food, Sun and Neon Nights</h3>
@@ -156,7 +159,7 @@
             <p class="text-contact">Have a question or an idea to collaborate? <br>
                 Get in touch—I’d love to hear from you and explore how we can work together.</p>
 
-            <div>
+            <div class="section-contact-form">
                 <form class="contact-form">
                     <div class="input-name-email">
 
@@ -176,6 +179,22 @@
                         <input id="help" type="text">
                     </div>
                 </form>
+
+                <div class="privacy-section">
+                    <form class="agree-privacy">
+                        <div class="privacy-wrapper">
+                            <input type="checkbox">
+                            <label for="">I've read the
+                                <a href="">privacy policy</a>
+                                and agree to the processing of my data as outlined.
+                            </label>
+                        </div>
+
+                    </form>
+                    <button class="share-btn" type="button">
+                        <p> Send</p>
+                    </button>
+                </div>
 
             </div>
 
@@ -202,8 +221,8 @@
                 <p>Travel Blog 2026</p>
 
                 <div class="footer-legal-links">
-                    <a href="">Impressum</a>
-                    <a class="cookie-preferences" href=""> Cookie Preferences</a>
+                    <a class="" href="./impressum.html">Impressum</a>
+                    <a class="cookie-preferences" href="./cookie_preferences.html"> Cookie Preferences</a>
                 </div>
             </div>
 
