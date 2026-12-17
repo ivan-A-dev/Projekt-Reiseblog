@@ -21,7 +21,7 @@ footer {
     position: sticky;
     top: 0;
     display: flex;
-
+    margin-top: 80px;
 
 
 }
@@ -65,6 +65,6 @@ footer a {
     margin-left: 24px;
 }
 
-.cookie-preferences{
+.cookie-preferences {
     margin-left: 24px;
 }

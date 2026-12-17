@@ -179,6 +179,15 @@ body {
     text-align: center;
 }
 
+.pages-slide {
+    z-index: 5 ;
+    top: 0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
 .slider-a {
     position: relative;
     background-color: black;
@@ -226,6 +235,7 @@ body {
 .slider-a-element {
     width: calc(100%/4);
     height: 100%;
+    position: relative;
 }
 
 .element-one {
@@ -417,6 +427,10 @@ input {
     color: rgba(78, 164, 135, 1);
 
 
+}
+
+.input-name-email>div {
+    flex: 1;
 }
 
 
